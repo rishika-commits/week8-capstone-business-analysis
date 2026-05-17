@@ -1,0 +1,7 @@
+CAPSTONE BUSINESS ANALYSIS REPORT
+
+Total Revenue: ₹12,365,048.00
+Average Sales: ₹123,650.48
+Best Region: North
+Best Product: Laptop
+R2 Score: 0.86
